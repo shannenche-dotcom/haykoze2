@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 28px 32px; gap: 16px; }
+  .row { display:flex; align-items:center; gap:18px; }
+  .a { color:#0066cc; font:400 17px/1.47 -apple-system,Inter,sans-serif; letter-spacing:-0.374px; text-decoration:none; }
+  .a-u { text-decoration:underline; }
+  .a-d { color:#2997ff; font:400 17px/1.47 -apple-system,Inter,sans-serif; }
+  .label { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 10px; color: var(--color-ink-muted-48); width: 140px; flex: 0 0 140px; }
+  .dark { background:#272729; color:#fff; padding:14px 18px; border-radius:8px; flex:1; }
+  .dense { font: 400 14px/2.41 -apple-system,Inter,sans-serif; color:#333; columns: 2; column-gap: 32px; }
+  .dense a { color:#333; text-decoration:none; display:block; }
+</style></head>
+<body><div class="card">
+  <div class="row"><div class="label">text-link</div><a class="a">Learn more about AR49</a> <a class="a a-u">View all specs</a></div>
+  <div class="row"><div class="label">text-link-on-dark</div>
+    <div class="dark"><a class="a-d">Read the engineering brief ›</a></div>
+  </div>
+  <div class="row" style="align-items:flex-start"><div class="label" style="padding-top:6px">dense-link · footer</div>
+    <div class="dense">
+      <a>AR49 Helmet</a><a>AR49 Cap</a><a>Replacement parts</a><a>Battery packs</a>
+      <a>Find a dealer</a><a>Site safety</a><a>Returns</a><a>Warranty</a>
+    </div>
+  </div>
+</div></body></html>

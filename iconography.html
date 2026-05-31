@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+  .card { padding: 32px; gap: 16px; }
+  .grid { display:grid; grid-template-columns: repeat(8, 1fr); gap: 14px; align-items:center; justify-items:center; }
+  .grid svg { width:22px; height:22px; stroke-width:1.5; color:#1d1d1f; }
+  .label { font: 400 10px/1 -apple-system,Inter,sans-serif; color:#7a7a7a; text-align:center; }
+  .cell { display:flex; flex-direction:column; align-items:center; gap:6px; }
+  .meta { font: 400 13px/1.4 -apple-system,Inter,sans-serif; color:#7a7a7a; }
+  .pill { display:inline-block; background:#f5f5f7; color:#1d1d1f; font:400 11px/1 ui-monospace,Menlo,monospace; padding:5px 8px; border-radius:9999px; margin-right:6px; }
+</style></head>
+<body><div class="card">
+  <div>
+    <span class="pill">Lucide</span><span class="pill">stroke 1.5px</span><span class="pill">currentColor</span>
+  </div>
+  <div class="meta">No native icon set was supplied. Lucide is the documented substitute for SF Symbols' line style. Swap the CDN ref if Haykozé ships an internal set.</div>
+  <div class="grid">
+    <div class="cell"><i data-lucide="search"></i><div class="label">search</div></div>
+    <div class="cell"><i data-lucide="shopping-bag"></i><div class="label">bag</div></div>
+    <div class="cell"><i data-lucide="menu"></i><div class="label">menu</div></div>
+    <div class="cell"><i data-lucide="x"></i><div class="label">x</div></div>
+    <div class="cell"><i data-lucide="chevron-right"></i><div class="label">chev-r</div></div>
+    <div class="cell"><i data-lucide="chevron-down"></i><div class="label">chev-d</div></div>
+    <div class="cell"><i data-lucide="play"></i><div class="label">play</div></div>
+    <div class="cell"><i data-lucide="user"></i><div class="label">user</div></div>
+    <div class="cell"><i data-lucide="hard-hat"></i><div class="label">helmet</div></div>
+    <div class="cell"><i data-lucide="fan"></i><div class="label">fan</div></div>
+    <div class="cell"><i data-lucide="battery-charging"></i><div class="label">battery</div></div>
+    <div class="cell"><i data-lucide="thermometer"></i><div class="label">temp</div></div>
+    <div class="cell"><i data-lucide="wind"></i><div class="label">wind</div></div>
+    <div class="cell"><i data-lucide="shield"></i><div class="label">shield</div></div>
+    <div class="cell"><i data-lucide="package"></i><div class="label">package</div></div>
+    <div class="cell"><i data-lucide="truck"></i><div class="label">ship</div></div>
+  </div>
+  <script>lucide.createIcons();</script>
+</div></body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 32px; gap: 16px; background: var(--color-canvas-parchment); }
+  .group { display:flex; gap:10px; flex-wrap:wrap; }
+  .chip { display:inline-flex; align-items:center; gap:10px; background:#fff; border:1px solid #e0e0e0; border-radius:9999px; padding:10px 16px; font:400 13px/1 -apple-system,Inter,sans-serif; color:#1d1d1f; }
+  .chip.sel { border:2px solid #0071e3; padding: 9px 15px; }
+  .swatch { width:18px; height:18px; border-radius:50%; }
+  .price { color:#7a7a7a; font-size:11px; }
+  .search { display:flex; align-items:center; gap:10px; background:#fff; border:1px solid rgba(0,0,0,0.08); border-radius:9999px; padding:11px 18px; font:400 16px/1 -apple-system,Inter,sans-serif; color:#1d1d1f; }
+  .search .icon { color:#7a7a7a; }
+  .label { font: 600 11px/1 -apple-system,Inter,sans-serif; color:#7a7a7a; letter-spacing:0.04em; text-transform: uppercase; }
+</style></head>
+<body><div class="card">
+  <div class="label">Configurator chips</div>
+  <div class="group">
+    <span class="chip sel"><span class="swatch" style="background:#fff;border:1px solid #ddd"></span>White<span class="price">+$0</span></span>
+    <span class="chip"><span class="swatch" style="background:#cfd2d6"></span>Silver<span class="price">+$0</span></span>
+    <span class="chip"><span class="swatch" style="background:#1d1d1f"></span>Graphite<span class="price">+$30</span></span>
+    <span class="chip"><span class="swatch" style="background:#1f3a5b"></span>Site Navy<span class="price">+$30</span></span>
+  </div>
+  <div class="label" style="margin-top:8px">Search input</div>
+  <div class="search"><span class="icon">⌕</span><span style="color:#7a7a7a">Search accessories</span></div>
+</div></body></html>

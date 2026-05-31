@@ -1,0 +1,48 @@
+/* Shared base for design-system preview cards.
+   Cards target ~700×variable. Render the spec inside; the asset name is shown
+   outside the card by the host. */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("../colors_and_type.css");
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  width: 700px;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  width: 700px;
+  padding: 28px 32px;
+  background: var(--color-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.card.dark { background: var(--color-surface-tile-1); color: var(--color-body-on-dark); }
+.card.parchment { background: var(--color-canvas-parchment); }
+
+.row { display: flex; gap: 12px; align-items: stretch; }
+.col { display: flex; flex-direction: column; gap: 6px; }
+
+.label-mono {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--color-ink-muted-48);
+  text-transform: none;
+}
+.dark .label-mono { color: var(--color-body-muted); }
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted-48);
+}

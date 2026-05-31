@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 28px 32px; gap: 14px; }
+  .col2 { display:grid; grid-template-columns:1fr 1fr; gap: 14px 24px; }
+  .item { display:flex; flex-direction:column; gap:4px; padding-left: 14px; position:relative; }
+  .item::before { content:""; position:absolute; left:0; top:8px; width:4px; height:4px; border-radius:50%; }
+  .do::before    { background:#0066cc; }
+  .dont::before  { background:#1d1d1f; }
+  .head { font: 600 12px/1 -apple-system,Inter,sans-serif; color:#7a7a7a; text-transform:uppercase; letter-spacing:0.06em; }
+  .text { font: 400 13px/1.4 -apple-system,Inter,sans-serif; color:#1d1d1f; }
+</style></head>
+<body><div class="card">
+  <div class="col2">
+    <div>
+      <div class="head" style="margin-bottom:10px">Do</div>
+      <div class="item do"><div class="text">One blue. Action Blue is the only interactive color.</div></div>
+      <div class="item do" style="margin-top:8px"><div class="text">Headlines at weight 600 with negative tracking.</div></div>
+      <div class="item do" style="margin-top:8px"><div class="text">Body at 17px / 1.47 — the brand reading pace.</div></div>
+      <div class="item do" style="margin-top:8px"><div class="text">Alternate light ↔ dark tiles for rhythm.</div></div>
+      <div class="item do" style="margin-top:8px"><div class="text">Press = scale(0.95). System-wide.</div></div>
+    </div>
+    <div>
+      <div class="head" style="margin-bottom:10px">Don't</div>
+      <div class="item dont"><div class="text">No second accent. No purple, no green, no orange.</div></div>
+      <div class="item dont" style="margin-top:8px"><div class="text">No shadows on cards, buttons, or text.</div></div>
+      <div class="item dont" style="margin-top:8px"><div class="text">No decorative gradients. Atmosphere is photographic.</div></div>
+      <div class="item dont" style="margin-top:8px"><div class="text">No weight 500. Ladder is 300 / 400 / 600 / 700.</div></div>
+      <div class="item dont" style="margin-top:8px"><div class="text">No emoji. Ever.</div></div>
+    </div>
+  </div>
+</div></body></html>

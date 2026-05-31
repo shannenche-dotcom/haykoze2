@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 32px; gap: 18px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .specimen { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 10px; background: var(--color-canvas-parchment); }
+  .specimen.dark { background: var(--color-surface-tile-1); }
+  .dot { width: 36px; height: 36px; border-radius: 50%; flex: 0 0 36px; border: 1px solid rgba(0,0,0,0.08); }
+  .meta { display: flex; flex-direction: column; gap: 2px; }
+  .name { font-size: 13px; font-weight: 600; color: var(--color-ink); }
+  .specimen.dark .name { color: var(--color-body-on-dark); }
+  .hex  { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11px; color: var(--color-ink-muted-48); }
+  .specimen.dark .hex { color: var(--color-body-muted); }
+</style></head>
+<body><div class="card">
+  <div class="row2">
+    <div class="specimen">
+      <div class="dot" style="background:#1d1d1f"></div>
+      <div class="meta"><div class="name">Ink · Body</div><div class="hex">#1d1d1f</div></div>
+    </div>
+    <div class="specimen">
+      <div class="dot" style="background:#333333"></div>
+      <div class="meta"><div class="name">Ink Muted 80</div><div class="hex">#333333</div></div>
+    </div>
+    <div class="specimen">
+      <div class="dot" style="background:#7a7a7a"></div>
+      <div class="meta"><div class="name">Ink Muted 48</div><div class="hex">#7a7a7a</div></div>
+    </div>
+    <div class="specimen dark">
+      <div class="dot" style="background:#ffffff"></div>
+      <div class="meta"><div class="name">Body On Dark</div><div class="hex">#ffffff</div></div>
+    </div>
+    <div class="specimen dark">
+      <div class="dot" style="background:#cccccc"></div>
+      <div class="meta"><div class="name">Body Muted</div><div class="hex">#cccccc</div></div>
+    </div>
+    <div class="specimen">
+      <div class="dot" style="background:rgba(0,0,0,0.04)"></div>
+      <div class="meta"><div class="name">Divider Soft</div><div class="hex">rgba(0,0,0,.04)</div></div>
+    </div>
+  </div>
+</div></body></html>

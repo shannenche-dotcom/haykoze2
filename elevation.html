@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 36px 32px; gap: 22px; background: var(--color-canvas-parchment); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: end; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px; background: var(--color-canvas); border-radius: 12px; }
+  .product { width: 200px; height: 120px; background: linear-gradient(180deg,#fff 0%, #ececef 100%); border-radius: 8px; }
+  .product.shadow { box-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0; }
+  .name { font-size: 12px; font-weight: 600; }
+  .meta { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 10px; color: var(--color-ink-muted-48); }
+</style></head>
+<body><div class="card">
+  <div class="row">
+    <div class="cell">
+      <div class="product"></div>
+      <div class="name">Flat</div>
+      <div class="meta">No shadow · UI default</div>
+    </div>
+    <div class="cell">
+      <div class="product shadow"></div>
+      <div class="name">Product shadow</div>
+      <div class="meta">rgba(0,0,0,.22) 3px 5px 30px</div>
+    </div>
+  </div>
+  <div class="meta" style="text-align:center">Exactly one drop-shadow exists in the system. Reserved for product imagery only — never on cards, buttons, or text.</div>
+</div></body></html>

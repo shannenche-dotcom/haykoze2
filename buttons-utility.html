@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .card { padding: 32px; gap: 18px; }
+  .group { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .btn-dark   { background:#1d1d1f; color:#fff; border:0; border-radius:8px; padding:8px 15px; font:400 14px/1 -apple-system,Inter,sans-serif; letter-spacing:-0.224px; }
+  .btn-pearl  { background:#fafafc; color:#333; border:3px solid rgba(0,0,0,0.04); border-radius:11px; padding:8px 14px; font:400 14px/1 -apple-system,Inter,sans-serif; }
+  .btn-icon   { width:44px; height:44px; border-radius:50%; border:0; background:rgba(210,210,215,0.64); display:inline-flex; align-items:center; justify-content:center; color:#1d1d1f; backdrop-filter: blur(20px); }
+  .label { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 10px; color: var(--color-ink-muted-48); width: 140px; }
+  .row { display: flex; align-items: center; gap: 16px; }
+  .photo-bg { background: linear-gradient(135deg,#3a4452,#1a1f29); padding:18px; border-radius:12px; display:inline-flex; gap:12px; }
+</style></head>
+<body><div class="card">
+  <div class="row"><div class="label">button-dark-utility</div>
+    <div class="group">
+      <button class="btn-dark">Sign In</button>
+      <button class="btn-dark">Bag</button>
+      <button class="btn-dark">EN</button>
+    </div>
+  </div>
+  <div class="row"><div class="label">button-pearl-capsule</div>
+    <div class="group">
+      <button class="btn-pearl">Specs</button>
+      <button class="btn-pearl">Compare</button>
+    </div>
+  </div>
+  <div class="row"><div class="label">button-icon-circular</div>
+    <div class="photo-bg">
+      <button class="btn-icon" aria-label="prev">‹</button>
+      <button class="btn-icon" aria-label="next">›</button>
+      <button class="btn-icon" aria-label="close">×</button>
+    </div>
+  </div>
+</div></body></html>
